@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Nook: relaxing colour by number</title>
+<meta name="description" content="Pixel Nook is a cosy colour-by-number pixel art game for Android. 850+ pictures, murals, a garden that grows as you colour. Works offline, no ads, no account.">
+<meta property="og:title" content="Pixel Nook">
+<meta property="og:description" content="Relaxing colour-by-number pixel art. Works offline, no ads, no account.">
+<meta property="og:image" content="img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face { font-family: "Pixelify Sans"; src: url(fonts/PixelifySans.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+:root { --bg: #fbf3e8; --check: #f5eadc; --ink: #3a2e39; --muted: #6b5f69; --pink: #d6336c; --pink-text: #c92b62; --edge: #efdfcd; --shadow: #e0c9b3; --surface: #fffdf8; }
+* { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0; color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg) conic-gradient(var(--check) 25%, transparent 0 50%, var(--check) 0 75%, transparent 0) 0 0 / 48px 48px;
+}
+main { max-width: 900px; margin: 0 auto; padding: 48px 20px 40px; }
+header { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+header img { width: 112px; height: 112px; border-radius: 24px; border: 3px solid var(--edge); box-shadow: 0 5px 0 var(--shadow); image-rendering: pixelated; background: var(--surface); }
+h1 { font-family: "Pixelify Sans", system-ui, sans-serif; font-weight: 600; font-size: clamp(44px, 9vw, 72px); line-height: 1; margin: 0; letter-spacing: 1px; }
+h1 span { color: var(--pink-text); }
+.tag { margin: 6px 0 0; font-size: 20px; color: var(--muted); font-weight: 600; }
+.card { background: var(--surface); border: 3px solid var(--edge); border-radius: 18px; box-shadow: 0 5px 0 var(--shadow); padding: 22px 24px; margin-top: 30px; }
+.soon { display: inline-block; margin-top: 4px; background: var(--pink); color: #fff; font-weight: 700; padding: 12px 20px; border-radius: 12px; box-shadow: 0 4px 0 #9e1f4a; }
+ul { margin: 12px 0 0; padding-left: 22px; }
+li { margin: 4px 0; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.shots img { width: 100%; border-radius: 14px; border: 3px solid var(--edge); box-shadow: 0 5px 0 var(--shadow); display: block; }
+footer { margin-top: 34px; color: var(--muted); font-size: 15px; display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--pink-text); font-weight: 700; }
+@media (max-width: 560px) { .shots { grid-template-columns: 1fr 1fr; } .shots img:nth-child(3) { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon.png" alt="Pixel Nook app icon: a pixel-art mug">
+    <div>
+      <h1>Pixel <span>Nook</span></h1>
+      <p class="tag">Relaxing colour by number, in pixels.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <span class="soon">Coming soon to Google Play</span>
+    <ul>
+      <li>850+ pixel pictures to colour, in five sizes up to 80 × 80</li>
+      <li>Big murals revealed tile by tile, and a garden that grows as you colour</li>
+      <li>Bead style, dark mode for bedtime and soft wooden sounds</li>
+      <li>Works offline. No ads, no account, nothing to sign up for</li>
+    </ul>
+  </section>
+
+  <div class="shots">
+    <img src="img/shot1.jpg" alt="Colouring a sunset picture square by square">
+    <img src="img/shot2.jpg" alt="A coral reef mural made of nine pictures">
+    <img src="img/shot3.jpg" alt="The garden with Pip and the flowers grown from finished pictures">
+  </div>
+
+  <footer>
+    <span>Made by Roxy Cat Games</span>
+    <a href="privacy-policy.html">Privacy policy</a>
+    <a href="mailto:roxycatgames@gmail.com">roxycatgames@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
