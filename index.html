@@ -29,7 +29,9 @@ ul { margin: 12px 0 0; padding-left: 22px; }
 li { margin: 4px 0; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
 .shots img { width: 100%; border-radius: 14px; border: 3px solid var(--edge); box-shadow: 0 5px 0 var(--shadow); display: block; }
-footer { margin-top: 34px; color: var(--muted); font-size: 15px; display: flex; gap: 18px; flex-wrap: wrap; }
+footer { margin-top: 34px; color: var(--muted); font-size: 15px; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+.studio { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+.studio img { width: 40px; height: 40px; image-rendering: pixelated; }
 a { color: var(--pink-text); font-weight: 700; }
 @media (max-width: 560px) { .shots { grid-template-columns: 1fr 1fr; } .shots img:nth-child(3) { display: none; } }
 </style>
@@ -61,7 +63,7 @@ a { color: var(--pink-text); font-weight: 700; }
   </div>
 
   <footer>
-    <span>Made by Roxy Cat Games</span>
+    <span class="studio"><img src="img/roxy.png" alt="Roxy the cat, the Roxy Cat Games logo">Made by Roxy Cat Games</span>
     <a href="privacy-policy.html">Privacy policy</a>
     <a href="mailto:roxycatgames@gmail.com">roxycatgames@gmail.com</a>
   </footer>
